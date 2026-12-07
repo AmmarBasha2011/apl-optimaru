@@ -2,7 +2,7 @@
   "name": "optimaru",
   "package": "optimaru",
   "version": "1.0.0",
-  "title": "مكتبة optimaru — مكتبة optimaru للغة APL للغة APL",
+  "title": "مكتبة optimaru للغة APL",
   "description": "مكتبة optimaru للغة APL. كلمات عربية للغة APL تلف حزمة optimaru.",
   "entry": "optimaru_funcs.py",
   "license": "PSF-2.0",
